@@ -52,6 +52,9 @@ td:first-child{font-weight:700}
 .tl{border-left:3px solid var(--bd);margin-left:10px;padding-left:24px}
 .tl .card{margin-bottom:18px;position:relative}
 .tl .card::before{content:"";position:absolute;left:-34px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--p);border:4px solid var(--bg)}
+.evidence-links p{margin:8px 0}
+.evidence-links a{color:var(--tx);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--p3);text-underline-offset:4px}
+.evidence-links a:hover,.evidence-links a:focus-visible{color:var(--p);text-decoration-color:var(--p)}
 footer{text-align:center;color:#fff;padding:36px 20px;background:linear-gradient(135deg,#4338ca,#6d28d9 50%,#0891b2)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .rv.on{opacity:1;transform:none}
