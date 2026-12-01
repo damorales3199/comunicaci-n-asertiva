@@ -463,6 +463,20 @@ footer {
     border-color: var(--p)
 }
 
+.evidence-links a {
+    color: var(--tx);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--p3);
+    text-underline-offset: 4px
+}
+
+.evidence-links a:hover,
+.evidence-links a:focus-visible {
+    color: var(--p);
+    text-decoration-color: var(--p)
+}
+
 .evi-img {
     width: 100%;
     height: auto;
