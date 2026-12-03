@@ -548,6 +548,26 @@ footer {
     color: var(--p)
 }
 
+.lista{
+    list-style:none;
+    padding:0;
+    margin:14px 0 0;
+    display:grid;gap:8px
+}
+
+.lista li{
+    padding:10px 14px;
+    border-radius:12px;
+    background:var(--soft);
+    border:1px solid var(--bd);
+    font-size:14px;
+    color:var(--mut)
+}
+
+.lista li strong{
+    color:var(--tx)
+}
+
 @media (prefers-reduced-motion:reduce) {
     .rv {
         opacity: 1;
